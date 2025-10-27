@@ -1,0 +1,46 @@
+# Ignorar módulos de Node.js (serán instalados en el contenedor)
+node_modules
+
+client/node_modules
+server/node_modules
+
+# Archivos de salida de React (en caso de que ya existan localmente)
+client/build
+client/dist
+
+# Archivos de configuración locales o sensibles
+.env
+.env.local
+.env.*.local
+
+# Archivos de logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración de control de versiones
+.git
+.gitignore
+
+# Archivos de caché de editores y entornos de desarrollo
+.vscode
+.idea
+*.swp
+*.swo
+*.bak
+
+# Directorios de pruebas
+coverage
+__tests__
+*.test.js
+*.spec.js
+
+# Archivos temporales
+tmp
+*.tmp

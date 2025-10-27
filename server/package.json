@@ -1,0 +1,46 @@
+{
+	"name": "server",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"start": "node index.js",
+		"dev": "nodemon index.js",
+		"migration:create": "npx sequelize-cli migration:generate --name",
+		"migration:up": "npx sequelize-cli db:migrate",
+		"migration:down": "npx sequelize-cli db:migrate:undo",
+		"migration:down:all": "npx sequelize-cli db:migrate:undo:all",
+		"seed:create": "npx sequelize-cli seed:generate --name",
+		"seed:run": "npx sequelize-cli db:seed:all",
+		"seed:undo": "npx sequelize-cli db:seed:undo",
+		"seed:undo:all": "npx sequelize-cli db:seed:undo:all"
+	},
+	"type": "commonjs",
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"@aws-sdk/client-s3": "^3.709.0",
+		"@aws-sdk/s3-request-presigner": "^3.709.0",
+		"@hapi/boom": "^10.0.1",
+		"@getbrevo/brevo": "^3.0.0",
+		"axios": "^1.7.7",
+		"bcryptjs": "^2.4.3",
+		"cors": "^2.8.5",
+		"cron": "^3.3.1",
+		"date-fns": "^4.1.0",
+		"dotenv": "^16.4.5",
+		"express": "^4.21.1",
+		"jsonwebtoken": "^9.0.2",
+		"path": "^0.12.7",
+		"pg": "^8.13.1",
+		"sequelize": "^6.37.5",
+		"swagger-jsdoc": "^6.2.8",
+		"swagger-ui-express": "^5.0.1",
+		"uuid": "^11.1.0"
+	},
+	"devDependencies": {
+		"nodemon": "^3.1.7",
+		"sequelize-cli": "^6.6.2"
+	}
+}
